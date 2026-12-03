@@ -75,7 +75,7 @@ may describe the same place.
 
 ## Locus
 
-A page that groups records that may be one place, so that the group can be cited. A Locus is not a record,
+A page that groups records that may be one place, so that the group can be linked to. A Locus is not a record,
 and it is not itself a statement that the records are the same place. See [Loci](./loci.md).
 
 ## Private until your dataset is published

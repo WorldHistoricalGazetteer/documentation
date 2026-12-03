@@ -18,7 +18,7 @@ the same.
 A `place:` identifier names a **gazetteer record**, that is, one source's account of a place, not
 the place itself: two sources describing the same city have two records, and two identifiers. To
 see what other records have been stated to describe the same place, open the record's
-[Concordance](./record-pages.md#the-concordance); to cite a group of similar records, use a
+[Concordance](./record-pages.md#the-concordance); to share a group of similar records, use a
 [locus](./loci.md).
 
 Identifiers take the form
