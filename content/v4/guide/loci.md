@@ -24,7 +24,8 @@ A locus is **not** a list of records. It is the **recipe** that produced the gro
 - the grouping settings you chose: how much each kind of evidence counts, and how strict the
   grouping is;
 - the records that were in the group when the locus was made, which say *which* group of the
-  results was meant.
+  results was meant;
+- any records you have [left out](#leaving-a-record-out).
 
 Each time a locus is opened, WHG **runs the recipe again**, against the data as it stands that day,
 and shows what it finds now. The records it shows can change: new records can join, and records
@@ -48,12 +49,18 @@ the buttons **Copy link** and **Recipe**.
 
 Then comes the group as it stands now, in a card: each current record, with its dates and source,
 marked **in recipe** if it was in the group when the recipe was made or **new** if it has joined
-since. The card says how the group was picked out of the search results and how many of the recipe's
-records are still among them. **About this cluster** follows (see
+since. Each record has a number, which it also carries on the map, and a **Leave out** button where the
+group has more than one record. Above the list, WHG may ask you to
+[check the group](#checking-a-group). The card says how the group was picked out of the search results
+and how many of the recipe's records are still among them. **About this cluster** follows (see
 [About this cluster, Wikipedia and environment](#about-this-cluster-wikipedia-and-environment)).
 
-The **right column** holds a map of the records the search returned, zoomed to the group, with the
-group's records highlighted; then an **Elsewhere** card with Wikipedia links where
+The **right column** holds a map zoomed to the group. Each of the group's records is a **numbered
+disc**, matching its number in the list; discs at nearly the same spot are set side by side, and
+separate as you zoom in. Pointing at a record in the list highlights its disc, and pointing at a disc
+highlights its record. The other records the search returned are small grey dots, and areas and lines
+are drawn as shapes. A record with no location has an outlined number in the list and no disc. Below
+the map are an **Elsewhere** card with Wikipedia links where
 they are known, and an **Environment** card.
 
 On a narrow screen the columns are stacked, with the map straight after the heading.
@@ -61,10 +68,38 @@ On a narrow screen the columns are stacked, with the map straight after the head
 ### The recipe
 
 The recipe is not shown on the page itself. The **Recipe** button opens it in a dialog: the search,
-the grouping settings, and the records that were in the group when the recipe was made. Every value
+the grouping settings, the records that were in the group when the recipe was made, and any records
+left out. Every value
 there is literal: these values, not whatever WHG's defaults are today, decide the answer. The
 dialog also shows the list of very common names that count for less in the grouping. That list is
 not part of the recipe: it is the search index's current list, taken each time the recipe is run.
+
+## Checking a group
+
+Grouping can put different places together, most often where one source says two records match a third.
+The locus page asks you to check a group in two cases:
+
+- **Far apart:** two of its records are more than 10 km apart.
+- **Shared identifier:** two or more records from the same source are linked to one identifier, which
+  need not itself be among the records shown.
+
+Neither means that the group is wrong. A large or historical place can have records far apart, and
+one place may appear twice in a source. The warnings change nothing about the grouping; they are a
+prompt to look, using the numbers to find each record on the map.
+
+## Leaving a record out
+
+If a record does not belong, press **Leave out**. WHG runs the same recipe again without that record,
+and without the links that go through it, so a group it was holding together may come apart.
+
+- What is left out is listed on the page, with **Put back** to include it again.
+- Leaving a record out changes the recipe, so it gives a **new address**. Copy that one if you want to
+  share your version. The earlier address still works as before, and the browser's Back button returns
+  to it.
+- It affects only this locus. It does not change the record, or anyone else's results, and it is not a
+  statement that the record is a different place. To say that, make a
+  [link](#linking-from-a-locus-page).
+- A recipe always keeps at least one record, so a group of one offers no **Leave out** button.
 
 ## Sharing a locus
 
