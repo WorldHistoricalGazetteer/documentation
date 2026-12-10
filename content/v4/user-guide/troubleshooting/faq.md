@@ -268,29 +268,28 @@ See: [Using the API](../export/api-basics.md)
 - **Always attribute** sources appropriately
 - Cite WHG using provided DOIs
 
-See: [Citation & Attribution](../export/citation.md)
+See: [How do I cite WHG?](#how-do-i-cite-whg)
 
 ### How do I cite WHG?
 
+The citations to use are shown with the data, and the
+[licence page](https://whgazetteer.org/license/) says how to cite WHG itself.
+
 **Citing the platform**:
 ```
-World Historical Gazetteer. (2024). Pittsburgh: University of Pittsburgh. 
-https://whgazetteer.org
+World Historical Gazetteer. Pittsburgh: University of Pittsburgh.
+https://whgazetteer.org. Accessed [date].
 ```
 
-**Citing a specific dataset**:
-```
-[Author]. (Year). [Dataset Title] [Data set]. World Historical Gazetteer. 
-https://doi.org/[DOI]
-```
+**Citing a dataset or collection**: use the citation on its page, with its DOI where it has one.
 
-**Citing a specific place**:
-```
-"[Place Name]," World Historical Gazetteer, accessed [Date], 
-https://whgazetteer.org/places/[ID]
-```
+**Citing a record**: use **How to cite this record** on its Record page. It names the record, the
+dataset it belongs to and the date you read it.
 
-See: [Citation & Attribution](../export/citation.md)
+**Citing a reference gazetteer**: use the citation in the Atlas's Gazetteers panel.
+
+**Citing a locus**: give its identifier and the date you consulted it, since the records it names
+change over time.
 
 ### Can I download all of WHG?
 
