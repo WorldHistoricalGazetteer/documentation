@@ -1,12 +1,14 @@
 # Atlas: Discovering Linked Places
 
-```{admonition} Beta: live now, for invited testers
+```{admonition} Test version, open to everyone
 :class: important
-**Atlas** is the new map-first way of exploring the World Historical Gazetteer. It is live at
-[whgazetteer.org/atlas/](https://whgazetteer.org/atlas/) and is open to WHG staff and signed-in beta
-testers only. It is changing as testers' reports come in. This page belongs to the draft
-[v4 user guide](./v4/userguide_index.md); to help test it, follow checklist N of the
-[Beta Testing Plan](./v3-3/beta-testing.md#n-atlas--gazetteers-panel).
+**Atlas** is the new map-first way of exploring the World Historical Gazetteer, at
+[whgazetteer.org/atlas/](https://whgazetteer.org/atlas/). Anyone can use it, signed in or not. It is a
+test version: things may change or break. To report a problem, use **Report a problem** on the Atlas
+page; you do not need an account.
+
+Making and disputing Links is still open to beta testers only. This page belongs to the draft
+[v4 user guide](./v4/userguide_index.md).
 ```
 
 ## The problem Atlas solves
@@ -180,7 +182,7 @@ permission.
 |---|---|
 | *"... took too long to come back. The service is running; please try again."* | The search service is up but slow for this request. Try again, or narrow the search. |
 | *"... is temporarily unavailable; the search service did not answer."* | The service could not be reached, and a banner at the bottom of the screen says so. This is a failure to ask, not a finding that nothing matches. |
-| *"This is a beta feature; request access to use it."* | Your account does not have beta access. The link opens the contact dialog. |
+| *"... could not be run: too many requests just now. Please wait a minute and try again."* | Many people are using it at once. For a brief refusal the page has already tried once more by itself. |
 
 "Not found" is reserved for the case where the service answered and has no such place. Failures that
 used to appear only in the browser console are now shown as a brief message as well.
@@ -216,8 +218,8 @@ Some controls are visible but disabled and carry a **planned** tag: **Itinerary*
 in the Gazetteers panel. They show where Atlas is heading and do nothing yet. Comments on
 how they should work are welcome.
 
-The planned **Attest** control has been replaced by **Link**, which works for beta testers. Signed in,
-use **Same place** or **Not the same** in a map popup or in the Place List to state that two places are,
+The planned **Attest** control has been replaced by **Link**, which works for beta testers. Signed in with
+beta access, use **Same place** or **Not the same** in a map popup or in the Place List to state that two places are,
 or are not, the same place. See [Linking records](./v4/guide/record-pages.md#linking-records-same-place-or-not).
 
 Some gazetteers (OpenStreetMap and OpenHistoricalMap) cannot be browsed as a whole in **Explore** mode.
@@ -226,7 +228,9 @@ notice.
 
 ## Reporting a problem
 
-Choose **BETA menu, then Report a snag**, or use the snag link in the Atlas navigation. The Atlas link
+Anyone can use **Report a problem** on the Atlas, Record and Locus pages, which opens the contact form.
+
+Beta testers should use **BETA menu, then Report a snag**, or the snag link in the Atlas navigation. That link
 opens the form with the feature area **Atlas** already chosen, and the report carries the Atlas state
 (in the page address it records). Say which search term and gazetteer were involved. Please do not
 include content from the `kain_par` or `vob_*` gazetteers in screenshots or public reports.

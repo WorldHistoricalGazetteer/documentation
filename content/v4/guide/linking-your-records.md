@@ -593,9 +593,8 @@ Your Profile page has a checkbox, **Show my name on Links I make**. Its help tex
 when not ticked, *"only you and WHG beta testers see your name; everyone else sees 'a WHG contributor'
 instead"*.
 
-In practice, during beta, the Links sections of Record pages are visible only to beta testers, so for
-now everyone who can see your Links sees your name, ticked or not. The box decides what everyone else
-will see once linking opens to all. You see your own Links as *"Linked by you"*.
+The Links sections of Record pages are open to everyone while the pages are being tested, so the box
+takes effect now. You see your own Links as *"Linked by you"*.
 
 Whatever the setting, a Link that involves a private or embargoed record is never shown in public (see
 [Private until your dataset is published](#private-until-your-dataset-is-published)), and **Links made by
@@ -626,8 +625,8 @@ less than a Link made by a person.
   only automatically, as described in [Getting started](#getting-started).
 - **A newly uploaded dataset does not enter the review process by itself.** Choose **Start the review
   process** on its page while it is private.
-- **Linking, the Concordance and Links made by people are open only to beta testers** until WHG v4 opens
-  to everyone.
+- **Making and disputing Links is open only to beta testers** until WHG v4 opens to everyone. Anyone can
+  read the Concordance and the Links people have made.
 - **Locations are points only**, and only the dataset's owner can add one.
 
 ### What is not built yet

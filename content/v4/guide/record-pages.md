@@ -37,8 +37,7 @@ A record's identifier is `place:<id>`, and its permanent address is `/entity/pla
 [Identifiers and Citation](./identifiers.md)). A `place:` identifier names a record, not a place:
 two sources describing the same city have two records and two identifiers.
 
-During beta the record page is a **preview** for beta testers, at `/atlas/place/<id>/`, marked
-*beta preview*. At the v4 release the same page is served at the record's own address,
+The record page is a **test version**, open to everyone, at `/atlas/place/<id>/`. At the v4 release the same page is served at the record's own address,
 `/entity/place:<id>/`.
 
 ## How the page is laid out
@@ -170,7 +169,7 @@ which.
 
 ## Linking records: same place, or not
 
-Signed-in beta testers can state that two records are the same place, or are not. Next to a record in an
+Making Links is still in beta: signed-in beta testers can state that two records are the same place, or are not. Next to a record in an
 [Atlas](../../atlas.md) map popup, in the Place List, in this page's Concordance (on each entry and each
 *co-cited* record) and on the member rows of a [locus page](./loci.md), the **Same place** and **Not the
 same** buttons open the **Link** sheet. It offers three choices:
@@ -243,8 +242,7 @@ is not a finding that there is no data.
 Only what anyone may see is ever sent to EDOPS. Records from private or embargoed sources are never
 sent; a beta tester who can see such a record is told that it was left out of the signature.
 
-During beta, *About this group* and the Environment card are shown to beta testers. **At release
-they are public**, for signed-out visitors too. Public visitors are shown only records anyone may
+*About this group* and the Environment card are shown to everyone, signed in or not. Public visitors are shown only records anyone may
 see: a record from an embargoed source is never described or counted for them. To keep the load on
 EDOPS fair, both are rate-limited per visitor; if you ask for many very quickly, the page may ask
 you to try again in a minute.
@@ -265,4 +263,4 @@ A record page is shown only for records in published datasets. Records in privat
 datasets are not shown to anyone outside the dataset's team, and asking for one gives the same
 "not found" answer as asking for a record that does not exist.
 
-During beta, record pages are shown to beta testers. At release they are public.
+Record pages are open to everyone while they are being tested.

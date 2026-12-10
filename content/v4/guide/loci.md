@@ -109,7 +109,7 @@ recipe's current results each time it is opened. It is **not** a permanent ident
 WHG does not currently offer permanent identifiers for loci. How loci will be made citable is
 [still being decided](https://github.com/WorldHistoricalGazetteer/place/issues/365).
 
-During beta, locus pages are available to beta testers.
+Locus pages are a test version, open to everyone.
 
 ## Each member links to its record
 
@@ -153,4 +153,4 @@ when the records lie within 50 km of each other (over the area they cover, Basin
 and otherwise a signature for each record's own river basin (BasinATLAS **level 8**), for up to
 eight records. Only records anyone may see are sent to EDOPS.
 
-These sections are shown to beta testers.
+These sections are shown to everyone.

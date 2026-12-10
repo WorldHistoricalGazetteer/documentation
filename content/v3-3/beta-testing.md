@@ -228,7 +228,8 @@ described (or is confusing even if "correct").
 ### N. Atlas & Gazetteers panel
 
 The **Atlas** is the map-first way of exploring WHG, at [whgazetteer.org/atlas/](https://whgazetteer.org/atlas/)
-(beta-gated: you need the beta-tester role, see *Getting access*). Background reading: the draft guide
+(open to everyone as a test version; sign in with the beta-tester role, see *Getting access*, to test
+the Link controls and to file snags). Background reading: the draft guide
 [Atlas: Discovering Linked Places](../atlas.md). The Atlas is live and fixes are landing in drops through
 the day, so this section's known-issues lists will shrink; re-check this page if something looks different.
 Start with **N1**, then take the blocks in any order. **N8** (tour and mobile) is a good last pass.
@@ -359,8 +360,7 @@ Known issues, please don't report:
 - [ ] **Basemap** menu (stack icon): WHG Enhanced, OpenStreetMap and Satellite switch the background; your
   results and layers stay put. The globe/flat projection toggle works.
 - [ ] **Share:** the share button on a result or popup copies a link (on a phone it opens the share sheet).
-  Open the link in a private window: it restores the place, gazetteer or zoom (note you must be signed in
-  with beta access to use the Atlas). A link of the form `?gazetteer=<ns>` opens that gazetteer in
+  Open the link in a private window: it restores the place, gazetteer or zoom, signed out. A link of the form `?gazetteer=<ns>` opens that gazetteer in
   **Explore**.
 - [ ] **Tour:** the signpost button (bottom left) starts the guided tour; steps should highlight the control
   they describe, and "Don't show this again" on the welcome panel is respected on reload.
