@@ -1644,7 +1644,7 @@ whgazetteer.org, which also refuses any field not listed in the request table, s
 ## Source Terms and Attribution
 
 WHG aggregates place data from more than two dozen source gazetteers, and **they do not share a
-single licence**. GeoNames is CC-BY, Wikidata is CC0, OpenStreetMap is ODbL, Getty TGN is ODC-By,
+single licence**. GeoNames is CC-BY, Wikidata is CC0, OpenStreetMap is ODbL, Getty TGN is CC0 (since December 2026; it was ODC-By),
 several contributed gazetteers are non-commercial, and a few carry one institution's bespoke terms.
 There is deliberately **no blanket licence over the aggregate**: each source carries its own, and
 WHG's curation licence is asserted *alongside* those terms, never instead of them.
