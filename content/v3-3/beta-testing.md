@@ -305,6 +305,7 @@ Known issues, please don't report:
 - [ ] **Coverage filters:** the **Area** switch is greyed out until you have selected an area (Areas mode);
   the **Date range** switch is greyed out until the date filter is on (N7). Once enabled, each hides
   gazetteers whose coverage lies outside your area or period.
+- [ ] In **Filter**, clicking a region on the map opens a box saying what it is, with **Search inside this area**.
 - [ ] Each row has an **i** button: details (records, dates, rights holder, source link), a **Cite this
   gazetteer** citation, a **licence badge** and download buttons.
 - [ ] In **Explore**, choosing a gazetteer shows its records on the map with a **Place list**: browsable and
@@ -320,18 +321,33 @@ Known issues, please don't report:
 - "Details withheld (licence)" on `kain_par`, `nl`, `chgis` is correct behaviour.
 
 #### N5. Layers, region sources and area selection
-- [ ] **Areas** mode, **Layers** button: the palette lists region/boundary sources. Switching a source on
-  draws its boundaries on the map; off removes them. Changing the basemap keeps them.
-- [ ] In **Areas** mode, name search for PeriodO, Cliopatria, Native Land and OSM misc shows an inline
-  "Name search isn't available for this source yet (planned)" rather than results or an error.
-- [ ] Click a region on the map: it is selected and appears as a chip; click again or use the chip's x to
-  deselect. Several areas can be selected together.
+- [ ] In **Areas** mode, click **Regions** (globe icon, beside Viewport). The panel lists the boundary sources;
+  choose one at a time. Its boundaries are drawn on the map in place of the previous source's. Changing the
+  basemap keeps them.
+- [ ] Some sources can't be searched by name yet. In **Areas** mode click **Regions** and choose **PeriodO**.
+  Then type at least two letters (e.g. *rome*) in the search box at the top. Instead of results, the drop-down
+  should say "Name search isn't available for this source yet (planned)", with the source's name beneath.
+  Repeat for **Cliopatria** and **OSM/OHM (Miscellaneous)**. Then choose **OpenStreetMap** again: the same
+  search now gives results.
+- [ ] Still in **Areas** mode with **OpenStreetMap** chosen, click a region on the map. It is outlined and
+  appears as a chip under the search bar. Click other regions to add them. Click a selected region again, or
+  use its chip's x, to remove it. With two or more selected, **Clear all areas** removes them all; with only
+  one, clicking empty map (e.g. open sea) also removes it.
+- [ ] Under the chips, **Boundary source** says where the selected boundary comes from, with a link, the rights
+  holder and a licence badge. Check it appears both for an area clicked on the map and for one chosen by name
+  search (try *North Norfolk*).
+- [ ] For **PeriodO** and **Cliopatria**, zoomed out, the map shows only a shaded coverage area; clicking it
+  tells you to zoom in. Zoom in until separate areas appear, then click one to select it.
+- [ ] Switch to **Places** and click a region. A box says what it is and gives its boundary source, with a
+  **Search inside this area** button. Clicking another region replaces the box; clicking the same region again,
+  or empty map, closes it.
 - [ ] The **viewport constraint** button is available on the flat map only (greyed with a tooltip on the
   globe). When on, search is limited to what you can see.
 
 Known issues, please don't report:
 - Repeated region labels where boundaries overlap.
 - Low-zoom gaps for polygon-dominant gazetteers (place#166); OHM square holes at low zoom.
+- Native Land is not offered as a region source (licence).
 
 #### N6. Type filter (AAT)
 - [ ] **Place categories** (the tag icon) shows the Getty AAT type tree. Expand and tick types; a count badge
