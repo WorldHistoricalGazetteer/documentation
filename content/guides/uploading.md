@@ -110,6 +110,16 @@ A `geowkt` value supersedes `lon`/`lat` entirely. If you supply both, the WKT ge
 with the coordinate columns are ignored.
 ```
 
+### Dates: `start_bound` and `end_bound`
+
+A year in `start` or `end` is read as exact. If it is only a limit, say so in the matching column:
+`earliest` ("no earlier than this") or `latest` ("no later than this"). Leave the column blank for an exact
+year. For example, `start` -27 with `start_bound` *earliest* means the place began no earlier than that year.
+
+The LP-TSV download uses the same four columns, so a downloaded file keeps its bounds when uploaded again.
+It gives one start and one end per place (the earliest start and latest end recorded); the LPF download
+keeps every timespan.
+
 ### Place types: `types` and `aat_types`
 
 `types` holds your own type labels and `aat_types` holds [Getty AAT](https://www.getty.edu/research/tools/vocabularies/aat/)
