@@ -919,39 +919,39 @@ appears in every candidate `id` and keys the response-root `attribution` object.
 ```{important}
 **`GET /api/sources/` is the authoritative list — read it rather than hard-coding this table.**
 Sources are added and retired, and the endpoint carries each one's licence and provenance. The table
-below was generated from it on **2026-09-21** and is a convenience, not a contract.
+below was generated from it on **2026-12-26** and is a convenience, not a contract.
 ```
 
-| Namespace | Source | Core |
-|---|---|---|
-| `gn` | [GeoNames](https://www.geonames.org) | ✅ |
-| `tgn` | [Getty TGN](https://www.getty.edu/research/tools/vocabularies/tgn) | ✅ |
-| `wd` | [Wikidata](https://www.wikidata.org) | ✅ |
-| `alc` | Alcedo |  |
-| `chgis` | [China Historical GIS (CHGIS)](https://sites.fas.harvard.edu/~chgis) |  |
-| `clio` | [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) |  |
-| `dgsd` | Digital Gazetteer of the Song Dynasty |  |
-| `dp` | [D-PLACE](https://d-place.org) |  |
-| `gb` | [GB1900](https://www.pastplace.org/data/#tabgb1900) |  |
-| `hgis` | HGIS de las Indias |  |
-| `iv` | Index Villaris |  |
-| `kain_par` | Ancient Parishes & Places of England & Wales (pre-1850) |  |
-| `nl` | [Native Land](https://native-land.ca) |  |
-| `ofs` | [Ottoman NFS Gazetteer](https://doi.org/10.5281/zenodo.7351936) |  |
-| `og` | Ottoman Gazetteer (ottgaz) |  |
-| `ohm` | [OpenHistoricalMap](https://www.openhistoricalmap.org) |  |
-| `osm` | [OpenStreetMap](https://www.openstreetmap.org) |  |
-| `osm_misc` | OSM/OHM (Miscellaneous) |  |
-| `pl` | [Pleiades](https://pleiades.stoa.org) |  |
-| `po` | [PeriodO](https://perio.do) |  |
-| `tm` | [Trismegistos](https://www.trismegistos.org) |  |
-| `ukhc` | [UK Historic Counties](https://county-borders.co.uk) |  |
-| `un` | [UN Countries](https://geoportal.un.org) |  |
-| `vob_cty` | GBHGIS Administrative Counties of England & Wales, 1911–1971 |  |
-| `vob_lgd` | GBHGIS Local Government Districts of England & Wales, 1911–1971 |  |
-| `vob_rc` | GBHGIS Registration Counties of England & Wales, 1851–1911 |  |
-| `vob_rd` | GBHGIS Registration Districts of England & Wales, 1851–1911 |  |
-| `whg` | Specialist Gazetteers |  |
+| Namespace | Source | Core | Years covered | Compiled |
+|---|---|---|---|---|
+| `gn` | [GeoNames](https://www.geonames.org) | ✅ | [0, 2026] |  |
+| `tgn` | [Getty TGN](https://www.getty.edu/research/tools/vocabularies/tgn) | ✅ | [-9999, 2026] |  |
+| `wd` | [Wikidata](https://www.wikidata.org) | ✅ | [-10000, 2126] |  |
+| `alc` | Alcedo | | [1786, 1789] |  |
+| `chgis` | [China Historical GIS (CHGIS)](https://sites.fas.harvard.edu/~chgis) | | [-763, 1982] |  |
+| `clio` | [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) | | [-3400, 2024] |  |
+| `dgsd` | Digital Gazetteer of the Song Dynasty | | [957, 1274] |  |
+| `dp` | [D-PLACE](https://d-place.org) | | [-6500, 2025] |  |
+| `gb` | [GB1900](https://www.pastplace.org/data/#tabgb1900) | | [1888, 1914] |  |
+| `hgis` | HGIS de las Indias | | [1701, 1808] |  |
+| `iv` | Index Villaris | | [1680, 1680] |  |
+| `kain_par` | Ancient Parishes & Places of England & Wales (pre-1850) | | [open, 1851] | 1851 |
+| `nl` | [Native Land](https://native-land.ca) | | — | 2026 |
+| `ofs` | [Ottoman NFS Gazetteer](https://doi.org/10.5281/zenodo.7351936) | | [1830, 1849] |  |
+| `og` | Ottoman Gazetteer (ottgaz) | | [1205, 2000] |  |
+| `ohm` | [OpenHistoricalMap](https://www.openhistoricalmap.org) | | [-10000, 2050] |  |
+| `osm` | [OpenStreetMap](https://www.openstreetmap.org) | | [-8000, 2119] |  |
+| `osm_misc` | OSM/OHM (Miscellaneous) | | — |  |
+| `pl` | [Pleiades](https://pleiades.stoa.org) | | [-9999, 2100] |  |
+| `po` | [PeriodO](https://perio.do) | | [-4567998050, 3000] |  |
+| `tm` | [Trismegistos](https://www.trismegistos.org) | | [-1538, 1998] |  |
+| `ukhc` | [UK Historic Counties](https://county-borders.co.uk) | | [1542, 1974] |  |
+| `un` | [UN Countries](https://geoportal.un.org) | | — | 2025 |
+| `vob_cty` | GBHGIS Administrative Counties of England & Wales, 1911–1971 | | [1911, 1981] |  |
+| `vob_lgd` | GBHGIS Local Government Districts of England & Wales, 1911–1971 | | [1911, 1981] |  |
+| `vob_rc` | GBHGIS Registration Counties of England & Wales, 1851–1911 | | [1851, 1921] |  |
+| `vob_rd` | GBHGIS Registration Districts of England & Wales, 1851–1911 | | [1851, 1921] |  |
+| `whg` | Specialist Gazetteers | | — |  |
 
 Candidate identifiers take the form `place:<namespace>:<local-id>` — for example
 `place:whg:1319:277`, `place:gn:1004740`. The `place:` prefix is the OpenRefine entity-type marker;
@@ -982,7 +982,16 @@ forward it.
 #### Temporal extent in `GET /api/sources/`
 
 Each entry in `GET /api/sources/` carries `temporal_extent`: `[earliest, latest]`, in years, where a
-negative year is BCE. Read it as the period a source *covers*, not the date it was compiled.
+negative year is BCE. Read it as the period a source *covers*, not the date it was compiled. When a
+source is a snapshot, the date it was compiled is in `source_year`, which is otherwise `null`.
+
+```{versionadded} 2026-12-26
+`source_year`. In the table above it is the **Compiled** column: `kain_par` 1851, `nl` 2026, `un` 2025.
+```
+
+⚠️ **BCE years in this endpoint are not all numbered alike.** For `wd`, `tgn`, `pl`, `tm`, `po` and
+`ohm` they are astronomical (year 0 is 1 BCE, so `-499` means 500 BCE). For the other sources the
+numbering has not been established. CE years are unaffected.
 
 ```{versionadded} 2026-10-09
 Sources that are snapshots no longer publish their compilation year as if it were their coverage.
