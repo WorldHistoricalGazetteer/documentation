@@ -928,8 +928,8 @@ below was generated from it on **2026-12-26** and is a convenience, not a contra
 | `tgn` | [Getty TGN](https://www.getty.edu/research/tools/vocabularies/tgn) | ✅ | [-9999, 2026] |  |
 | `wd` | [Wikidata](https://www.wikidata.org) | ✅ | [-10000, 2126] |  |
 | `alc` | Alcedo | | [1786, 1789] |  |
-| `chgis` | [China Historical GIS (CHGIS)](https://sites.fas.harvard.edu/~chgis) | | [-763, 1982] |  |
-| `clio` | [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) | | [-3400, 2024] |  |
+| `chgis` | [China Historical GIS (CHGIS)](https://sites.fas.harvard.edu/~chgis) | | [-762, 1982] |  |
+| `clio` | [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) | | [-3399, 2024] |  |
 | `dgsd` | Digital Gazetteer of the Song Dynasty | | [957, 1274] |  |
 | `dp` | [D-PLACE](https://d-place.org) | | [-6500, 2025] |  |
 | `gb` | [GB1900](https://www.pastplace.org/data/#tabgb1900) | | [1888, 1914] |  |
@@ -989,9 +989,10 @@ source is a snapshot, the date it was compiled is in `source_year`, which is oth
 `source_year`. In the table above it is the **Compiled** column: `kain_par` 1851, `nl` 2026, `un` 2025.
 ```
 
-⚠️ **BCE years in this endpoint are not all numbered alike.** For `wd`, `tgn`, `pl`, `tm`, `po` and
-`ohm` they are astronomical (year 0 is 1 BCE, so `-499` means 500 BCE). For the other sources the
-numbering has not been established. CE years are unaffected.
+⚠️ **BCE years are astronomical** (year 0 is 1 BCE, so `-499` means 500 BCE) for `wd`, `tgn`, `pl`,
+`tm`, `po`, `ohm`, `chgis` and `clio`. Other sources are served as they were supplied: contributed data
+is numbered historically wherever it can be tested, and OSM has no stated convention. CE years are
+unaffected.
 
 ```{versionadded} 2026-10-09
 Sources that are snapshots no longer publish their compilation year as if it were their coverage.
