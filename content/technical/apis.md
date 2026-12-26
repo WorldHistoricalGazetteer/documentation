@@ -228,7 +228,7 @@ curl "https://whgazetteer.org/entity/place:gn:745044/api?token=<token>"
     {"toponym": "Byzantium", "lang": "en"},
     {"toponym": "İstanbul", "lang": "tr"}
   ],
-  "types": [{"identifier": "PPLA", "label": "P", "sourceLabel": "P.PPLA"}],
+  "types": [{"identifier": "https://www.geonames.org/ontology#P.PPLA", "label": "P", "sourceLabel": "P.PPLA"}],
   "links": [],
   "when": {},
   "attribution": {
@@ -296,7 +296,7 @@ curl "https://whgazetteer.org/entity/place:169687/api?token=<token>"
   },
   "geometry": {"type": "Point", "coordinates": [-0.1275, 51.50722]},
   "names": [{"toponym": "London", "citations": [{"id": "...", "label": "Getty TGN"}]}],
-  "types": [{"label": "inhabited places", "identifier": "aat:300008347"}],
+  "types": [{"identifier": "http://vocab.getty.edu/aat/300008347", "label": "tgn", "sourceLabel": "getty-tgn:300008347"}],
   "links": [{"type": "closeMatch", "identifier": "tgn:7011781"}],
   "when": {"timespans": [{"start": {"earliest": "43"}, "end": {"latest": ""}}]},
   "attribution": { /* as above; for WHG-native records the terms come from the */
@@ -694,7 +694,7 @@ The following parameters can be included in each query object within a reconcili
 |---|---|---|---|---|
 | `countries` | array or string | ✅ | ✅ | ISO 3166-1 alpha-2 country codes. Format: `["US","GB"]` or `"US,GB"`. |
 | `fclasses` | array or string | ✅ | ✅ | GeoNames feature classes: `A` (administrative), `H` (hydrographic), `L` (parks/areas), `P` (populated places), `R` (roads/railroads), `S` (spots/buildings), `T` (hypsographic), `U` (undersea), `V` (vegetation). Case-insensitive. ⚠️ **In practice this also restricts results to GeoNames** — see the pitfalls below. |
-| `types` | array or string | ✅ | ✅ | AAT place type identifiers (e.g. `"aat:300008347"`). Matched against the `types.identifier` field. |
+| `types` | array or string | ✅ | ✅ | Place types, as AAT identifiers (e.g. `"aat:300008347"`) or a source vocabulary's own term, given as its URI (e.g. `"http://www.wikidata.org/entity/Q515"`) or its short code (e.g. `"Q515"`, `"PPLC"`). |
 | `namespaces` | string | ✅ | ✅ | Comma-separated source namespace codes. `whg` = WHG, `gn` = GeoNames, `tgn` = Getty TGN. Omit for all sources. |
 
 #### Temporal Filtering
@@ -1023,7 +1023,7 @@ Each entry in a query's `result` array is an object with the following fields:
 | `confidence` | number | **Absolute** match quality, 0–100, unlike `score` which is relative to the response. ⚠️ **Measures name match only and carries no geographic term** — it cannot tell you the candidate is the right *place*. Omitted entirely when unmeasured, so "not measured" stays distinguishable from "measured badly"; test for presence before thresholding. |
 | `repr_point` | array | `[lon, lat]` representative point, guaranteed to lie within the candidate's own geometry. Useful as a cheap post-filter when a containment scope is coarser than you want. |
 | `ccodes` | array | ISO 3166-1 alpha-2 country codes as the source recorded them. |
-| `place_types` | array | **What the place is, in the source's own vocabulary**: a list of `{"identifier", "label"}` objects. For Wikidata (`wd`) results `identifier` is a class QID (the entity's P31 values, e.g. `Q149621`) and `label` is `wikidata`; for GeoNames (`gn`) `identifier` is the feature code (e.g. `PPL`) and `label` the feature class (e.g. `P`), as observed on production 2026-11-18. A client that wants settlements, say, filters on this field, not on `type`. Frequently `[]`. |
+| `place_types` | array | **What the place is, in the source's own vocabulary**: a list of `{"identifier", "label"}` objects. `identifier` is normally the URI of the source's own term (e.g. `http://www.wikidata.org/entity/Q515`, `https://www.geonames.org/ontology#P.PPL`), with `label` naming the vocabulary (`wikidata`, or the GeoNames feature class such as `P`). AAT concepts appear as `aat:<number>`. Some contributed records have no URI, and their `identifier` is empty or a plain term. A client that wants settlements, say, filters on this field, not on `type`. Frequently `[]`. |
 | `wikipedia` | array | Wikipedia links, where known. Frequently `[]`. |
 
 ```{versionadded} 2026-10-09
@@ -1275,7 +1275,7 @@ Because WHG aggregates several upstream sources (GeoNames, Wikidata, OSM/OHM, Ge
 
   ```{note}
   **One caveat if you are migrating today: AAT matching is currently exact, not hierarchical.** The
-  `types` facet matches `types.identifier`, and the field that would carry ancestors (`types.aat_paths`)
+  `types` filter matches the concept itself, and the field that would carry ancestors (`types.aat_paths`)
   is present in the index but **not yet populated**. So asking for a broad concept does *not* return
   everything beneath it — you must name the specific concepts you want. Coverage is also uneven: AAT
   identifiers are mapped for some sources and not others
