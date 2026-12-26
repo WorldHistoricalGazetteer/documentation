@@ -990,9 +990,8 @@ source is a snapshot, the date it was compiled is in `source_year`, which is oth
 ```
 
 ⚠️ **BCE years are astronomical** (year 0 is 1 BCE, so `-499` means 500 BCE) for `wd`, `tgn`, `pl`,
-`tm`, `po`, `ohm`, `chgis` and `clio`. Other sources are served as they were supplied: contributed data
-is numbered historically wherever it can be tested, and OSM has no stated convention. CE years are
-unaffected.
+`tm`, `po`, `ohm`, `chgis`, `clio` and contributed (`whg`) data. OSM has no stated convention for
+its few BCE dates. CE years are unaffected.
 
 ```{versionadded} 2026-10-09
 Sources that are snapshots no longer publish their compilation year as if it were their coverage.
